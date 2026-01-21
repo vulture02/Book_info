@@ -1,0 +1,14 @@
+# Ignore env files
+.env
+.env.*
+
+# Ignore Maven build
+**/target/
+
+# IDE files
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
